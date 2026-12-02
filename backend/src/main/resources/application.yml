@@ -4,6 +4,12 @@ server:
 spring:
   application:
     name: estera-api
+  main:
+    lazy-initialization: true
+  datasource:
+    hikari:
+      maximum-pool-size: 4
+      minimum-idle: 1
   servlet:
     multipart:
       max-file-size: 40MB
